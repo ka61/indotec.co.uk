@@ -4,21 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>INDOTEC LIMITED — Offline-First 3D Geospatial SaaS &amp; AI Software</title>
-  <meta name="description" content="INDOTEC LIMITED is a UK software product company building IndoorStep™ — offline-first 3D indoor wayfinding, OGC/Apple IMDF 1.0 compilation, and browser-native spatial AI software.">
+  <meta name="description" content="INDOTEC LIMITED is a UK software product company building IndoorStep™ — zero-hardware 3D indoor wayfinding, OGC/Apple IMDF 1.0 tooling, and spatial AI on Google Cloud.">
   <link rel="canonical" href="https://indotec.co.uk/">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="./assets/favicon-64.png" type="image/png" sizes="64x64">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
-  <meta name="theme-color" content="#0F1629">
+  <meta name="theme-color" content="#0A1338">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://indotec.co.uk/">
   <meta property="og:title" content="INDOTEC LIMITED — Offline-First 3D Geospatial SaaS &amp; AI Software">
-  <meta property="og:description" content="UK software product company building IndoorStep™ — zero-hardware 3D indoor wayfinding, OGC IMDF 1.0 tooling, and cloud-native geospatial AI.">
+  <meta property="og:description" content="UK software product company building IndoorStep™ — browser-native 3D indoor wayfinding, OGC IMDF 1.0 compilation, and open-core spatial software.">
   <meta property="og:image" content="https://indotec.co.uk/assets/indotec-og-banner.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="INDOTEC LIMITED — Offline-First 3D Geospatial SaaS &amp; AI Software">
-  <meta name="twitter:description" content="UK software product company building IndoorStep™ — browser-native 3D indoor wayfinding and OGC IMDF 1.0 software.">
   <meta name="twitter:image" content="https://indotec.co.uk/assets/indotec-og-banner.jpg">
 
   <link rel="stylesheet" href="./styles.css">
@@ -69,29 +71,33 @@
 <body>
   <header class="site-header">
     <div class="wrap nav-bar">
-      <a class="brand" href="#top" aria-label="INDOTEC LIMITED Home">
-        <img src="./assets/indotec-logo-256.png" alt="INDOTEC logo" width="34" height="34">
-        <span>INDOTEC <span class="brand-sub">LIMITED</span></span>
-      </a>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#products">Products</a>
-        <a href="#technology">Technology</a>
-        <a href="#open-core">Open Core</a>
-        <a href="#company">Company</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="nav-left">
+        <a class="brand" href="#top">
+          <img src="./assets/indotec-logo-256.png" alt="INDOTEC" width="26" height="26">
+          <span class="brand-name">INDOTEC</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#products">Products</a>
+          <a href="#technology">Architecture</a>
+          <a href="#open-core">Open Core</a>
+          <a href="#company">Company</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
       <div class="nav-actions">
-        <a class="btn btn-primary btn-sm" href="https://indoorstep.org" target="_blank" rel="noopener">Explore IndoorStep &rarr;</a>
+        <a class="nav-meta" href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">GitHub &nearr;</a>
+        <a class="btn btn-primary btn-sm" href="https://indoorstep.org" target="_blank" rel="noopener">IndoorStep&trade; &rarr;</a>
       </div>
       <button class="menu-btn" type="button" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
     </div>
     <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile navigation">
       <a href="#products">Products</a>
-      <a href="#technology">Technology</a>
+      <a href="#technology">Architecture</a>
       <a href="#open-core">Open Core</a>
       <a href="#company">Company</a>
       <a href="#contact">Contact</a>
-      <a href="https://indoorstep.org" target="_blank" rel="noopener" style="color:#7ae7d1">Explore IndoorStep &rarr;</a>
+      <a href="https://indoorstep.org" target="_blank" rel="noopener" style="color:var(--accent)">IndoorStep&trade; &rarr;</a>
     </nav>
   </header>
 
@@ -99,299 +105,204 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow"><span class="dot" aria-hidden="true"></span> UK Software Product Company &middot; London, UK</div>
-          <h1>Offline-First <span class="grad-text">3D Geospatial SaaS</span> &amp; AI Software</h1>
+          <div class="kicker">
+            <span class="kicker-dots" aria-hidden="true"><i></i><i></i></span>
+            INDOTEC LIMITED &middot; LONDON, UK
+          </div>
+          <h1>3D geospatial SaaS <span class="hi">and spatial AI.</span></h1>
           <p class="hero-lead">
-            <strong>INDOTEC LIMITED</strong> engineers browser-native spatial intelligence, open indoor mapping standards, and zero-hardware 3D wayfinding software—powering complex public buildings with zero app install and zero Bluetooth beacons.
+            We build <strong>IndoorStep&trade;</strong> — offline-first 3D indoor wayfinding and OGC IMDF 1.0 mapping software that runs in mobile browsers with zero app install and zero beacons.
           </p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="https://indoorstep.org/app?demo=hospital" target="_blank" rel="noopener">Launch IndoorStep&trade; 3D Demo &rarr;</a>
-            <a class="btn btn-ghost-dark" href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">Open-Core on GitHub &nearr;</a>
+            <a class="btn btn-primary" href="https://indoorstep.org/app?demo=hospital" target="_blank" rel="noopener">Open Live 3D Demo &rarr;</a>
+            <a class="btn btn-white" href="https://indoorstep.org/venues" target="_blank" rel="noopener">5 Live UK Venues</a>
           </div>
-          <div class="hero-metrics" aria-label="Platform highlights">
-            <div class="metric">
-              <strong>0 Beacons</strong>
-              <span>100% browser-native</span>
-            </div>
-            <div class="metric">
-              <strong>OGC IMDF 1.0</strong>
-              <span>Canonical data core</span>
-            </div>
-            <div class="metric">
-              <strong>Offline PWA</strong>
-              <span>Works in basements</span>
-            </div>
-            <div class="metric">
-              <strong>UK Co. 16181089</strong>
-              <span>Registered in London</span>
-            </div>
-          </div>
+          <a class="hero-sublink" href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">Inspect our public Open-Core repository on GitHub &rarr;</a>
+          <p class="hero-note">Built on OGC / Apple IMDF 1.0 &middot; Hosted on Google Cloud (europe-west1) &middot; UK Co. No. 16181089</p>
         </div>
 
-        <div class="hero-card">
-          <div class="hero-card-bar">
-            <span class="hero-card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span>indoorstep.org &middot; Live 3D Wayfinding</span>
-            <span class="live-pill">Live on GCP</span>
+        <div>
+          <div class="showcase-frame">
+            <img id="hero-shot" src="./assets/product-indoorstep-3d.jpg" alt="IndoorStep live 3D multi-floor wayfinding" width="960" height="600">
           </div>
-          <div class="hero-card-img">
-            <img src="./assets/product-indoorstep-3d.jpg" alt="IndoorStep 3D multi-floor indoor wayfinding running in a web browser" width="960" height="600">
+          <div class="showcase-tabs" role="tablist" aria-label="Product views">
+            <button class="tab-btn active" type="button" role="tab" aria-selected="true"
+              data-src="./assets/product-indoorstep-3d.jpg"
+              data-cap="IndoorStep™ 3D PWA — multi-floor routing with wheelchair step-free safety.">1 &nbsp;3D Wayfinding</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false"
+              data-src="./assets/product-imdf-validator.jpg"
+              data-cap="Free in-browser OGC / Apple IMDF 1.0 validator — 12 geometry &amp; accessibility checks.">2 &nbsp;IMDF Validator</button>
+            <button class="tab-btn" type="button" role="tab" aria-selected="false"
+              data-src="./assets/product-venue-admin.jpg"
+              data-cap="Venue Operations Portal — live lift outage detours, 3-line embed SDK &amp; commercial cards.">3 &nbsp;Venue Ops</button>
           </div>
-          <div class="hero-card-foot">
-            <span>Flagship Product: <strong>IndoorStep&trade;</strong></span>
-            <a href="https://indoorstep.org/venues" target="_blank" rel="noopener">View 5 Live UK Venues &rarr;</a>
-          </div>
+          <p class="showcase-cap" id="hero-cap">IndoorStep&trade; 3D PWA &mdash; multi-floor routing with wheelchair step-free safety.</p>
         </div>
       </div>
     </section>
 
     <section class="section" id="products">
       <div class="wrap">
-        <div class="sec-head">
-          <span class="sec-tag">Flagship Software Platform</span>
-          <h2>IndoorStep&trade; — 3D Indoor Wayfinding &amp; Spatial Data Infrastructure</h2>
-          <p>
-            Built and operated by INDOTEC LIMITED, IndoorStep converts existing floorplan PDFs, AutoCAD DXF drawings, and OpenStreetMap geometry into fast, step-free 3D indoor maps that open instantly via QR code, link, or 3-line website embed.
-          </p>
-        </div>
-
-        <div class="cards-3">
-          <article class="card">
-            <div class="card-media">
-              <img src="./assets/product-indoorstep-3d.jpg" alt="IndoorStep 3D multi-floor shopping centre navigation" loading="lazy" width="640" height="400">
-            </div>
-            <div class="card-body">
-              <span class="badge">Consumer 3D PWA</span>
-              <h3>Browser-Native 3D &amp; Step-Free Wayfinding</h3>
-              <p>
-                Doorstep-to-room pedestrian routing across multi-floor shopping centres, hospitals, university campuses, and transit hubs—with wheelchair step-free safety, live GPS handoff, 14 languages, and offline Service Worker caching.
-              </p>
-              <a class="card-link" href="https://indoorstep.org" target="_blank" rel="noopener">Visit indoorstep.org &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-media">
-              <img src="./assets/product-imdf-validator.jpg" alt="IndoorStep OGC Apple IMDF 1.0 Validator tool" loading="lazy" width="640" height="400">
-            </div>
-            <div class="card-body">
-              <span class="badge teal">OGC / Apple IMDF 1.0</span>
-              <h3>Universal IMDF Compiler &amp; Free Browser Validator</h3>
-              <p>
-                Deterministic pipelines compile AutoCAD <code>.dxf</code>, OpenStreetMap footpaths, and AI-extracted PDF floorplans into canonical OGC IMDF 1.0 bundles with automatic topology healing and 12-rule step-free compliance audits.
-              </p>
-              <a class="card-link" href="https://indoorstep.org/tools/imdf-validator" target="_blank" rel="noopener">Try Free IMDF Validator &rarr;</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-media">
-              <img src="./assets/product-venue-admin.jpg" alt="IndoorStep Venue Operations Portal and Embed SDK" loading="lazy" width="640" height="400">
-            </div>
-            <div class="card-body">
-              <span class="badge">B2B SaaS &amp; Embed SDK</span>
-              <h3>Live Venue Ops, Outage Detours &amp; 3-Line Embed</h3>
-              <p>
-                Facility teams toggle out-of-service lifts or escalators in seconds, drop an interactive 3D map onto any website with 3 lines of HTML, showcase sponsored units or vacant spaces &ldquo;To Let&rdquo;, and mint doorstep QR shortlinks (<code>istep.to</code>).
-              </p>
-              <a class="card-link" href="https://indoorstep.org/developers" target="_blank" rel="noopener">Read Developer Docs &rarr;</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="venues-strip">
+        <div class="sec-top">
           <div>
-            <strong style="display:block;font-size:14.5px">Live UK Reference Deployments</strong>
-            <span style="font-size:13px;color:var(--ink-muted)">Public multi-floor 3D packs running live in production on Google Cloud:</span>
+            <h2>Flagship product: IndoorStep&trade;</h2>
+            <p>One software pipeline from raw venue floorplans to browser-native 3D navigation and live operations.</p>
           </div>
-          <div class="venues-strip-list">
-            <a class="venue-pill" href="https://indoorstep.org/app?packId=festival-place-v8-public" target="_blank" rel="noopener">Festival Place</a>
-            <a class="venue-pill" href="https://indoorstep.org/app?packId=royal-hampshire-county-hospital-v13-public" target="_blank" rel="noopener">Royal Hampshire Hospital</a>
-            <a class="venue-pill" href="https://indoorstep.org/app?packId=the-swan-centre-v8-public" target="_blank" rel="noopener">The Swan Centre</a>
-            <a class="venue-pill" href="https://indoorstep.org/app?packId=guy-s-hospital-v3-public" target="_blank" rel="noopener">Guy&rsquo;s Hospital</a>
-            <a class="venue-pill" href="https://indoorstep.org/app?packId=university-of-winchester-public" target="_blank" rel="noopener">University of Winchester</a>
+          <a class="sec-link" href="https://indoorstep.org" target="_blank" rel="noopener">Visit indoorstep.org &rarr;</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-num">1</span>
+            <h3>Universal IMDF 1.0 Compilation</h3>
+            <p>Compile PDF floorplans, AutoCAD <code>.dxf</code> drawings, and OpenStreetMap paths into strict OGC / Apple IMDF 1.0 with automated geometry healing.</p>
+            <a class="card-a" href="https://indoorstep.org/tools/imdf-validator" target="_blank" rel="noopener">Try free IMDF validator &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-num">2</span>
+            <h3>Offline 3D &amp; Step-Free Routing</h3>
+            <p>Doorstep-to-room pedestrian wayfinding across floors and campus buildings — enforcing wheelchair-safe lift routes, offline PWA caching, and QR links (<code>istep.to</code>).</p>
+            <a class="card-a" href="https://indoorstep.org/app?demo=hospital" target="_blank" rel="noopener">Launch 3D hospital demo &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="card-num">3</span>
+            <h3>Live Venue Ops &amp; 3-Line Embed</h3>
+            <p>Toggle broken lifts or escalators in seconds, embed interactive 3D maps on any site via <code>embed.js</code>, and surface sponsor or vacant unit leasing cards.</p>
+            <a class="card-a" href="https://indoorstep.org/developers" target="_blank" rel="noopener">Read developer docs &rarr;</a>
+          </article>
+        </div>
+
+        <div class="venue-bar">
+          <div class="venue-bar-label">Live UK deployments <span>5 public venues on indoorstep.org</span></div>
+          <div class="pills">
+            <a class="pill" href="https://indoorstep.org/app?packId=festival-place-v8-public" target="_blank" rel="noopener">Festival Place</a>
+            <a class="pill" href="https://indoorstep.org/app?packId=royal-hampshire-county-hospital-v13-public" target="_blank" rel="noopener">Royal Hampshire Hospital</a>
+            <a class="pill" href="https://indoorstep.org/app?packId=the-swan-centre-v8-public" target="_blank" rel="noopener">The Swan Centre</a>
+            <a class="pill" href="https://indoorstep.org/app?packId=guy-s-hospital-v3-public" target="_blank" rel="noopener">Guy&rsquo;s Hospital</a>
+            <a class="pill" href="https://indoorstep.org/app?packId=university-of-winchester-public" target="_blank" rel="noopener">Univ. of Winchester</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" id="technology">
+    <section class="section section-white" id="technology">
       <div class="wrap">
-        <div class="sec-head">
-          <span class="sec-tag">Core Software Engineering</span>
-          <h2>Cloud-Native Spatial AI with Deterministic Routing Guarantees</h2>
-          <p>
-            Every component of INDOTEC&rsquo;s software stack is engineered as a scalable, self-serve software product—combining multimodal AI extraction with mathematically verified indoor geometry.
-          </p>
+        <div class="sec-top">
+          <div>
+            <h2>Engineering &amp; cloud architecture</h2>
+            <p>Software product R&amp;D built for deterministic routing safety, fast edge delivery, and strict privacy.</p>
+          </div>
+          <a class="sec-link" href="https://indoorstep.org/docs" target="_blank" rel="noopener">Technical docs &rarr;</a>
         </div>
 
-        <div class="arch-grid">
-          <div class="arch-card">
-            <div class="arch-ic" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-            </div>
-            <h3>Canonical OGC / Apple IMDF 1.0 Core</h3>
-            <p>
-              All venue geometry compiles through a strict IMDF 1.0 + <code>indoorstep.ext.json</code> pipeline that automatically untangles self-intersecting rings, anchors points inside concave rooms, binds doorways to exact wall segments, and detours paths around 3D fixtures and kiosks.
-            </p>
+        <div class="grid-4">
+          <div class="spec-card">
+            <div class="spec-tag">Google Cloud</div>
+            <h3>Cloud-Native Stack</h3>
+            <p>Cloud Run (<code>europe-west1</code>), Cloud Firestore, Cloud Storage, Artifact Registry, and Vertex AI / Gemini multimodal pipelines.</p>
           </div>
-
-          <div class="arch-card">
-            <div class="arch-ic" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M5 10a7 7 0 0 0 14 0"/><line x1="12" y1="17" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
-            </div>
-            <h3>Multimodal AI Floorplan Intelligence</h3>
-            <p>
-              Runs natively on Google Cloud (Cloud Run in <code>europe-west1</code>, Cloud Firestore, Cloud Storage, and Vertex AI / Gemini) to power multi-stage PDF floorplan compilation, natural-language venue editing, semantic indoor search, and transient sign reading.
-            </p>
+          <div class="spec-card">
+            <div class="spec-tag">Spatial AI</div>
+            <h3>Multi-Stage Extraction</h3>
+            <p>Automated PDF parsing, topology QA healing, natural-language map editing, and semantic multi-floor venue search.</p>
           </div>
-
-          <div class="arch-card">
-            <div class="arch-ic" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <h3>Publish-Time Certified Step-Free Routing</h3>
-            <p>
-              Automated golden-route gates enforce zero wall-cuts, zero back-wall detours, bidirectional pedestrian walkways, and strict <code>stepFree: false</code> isolation on steps and escalators—so wheelchair users are routed exclusively via verified ramps and lifts.
-            </p>
+          <div class="spec-card">
+            <div class="spec-tag">Accessibility</div>
+            <h3>Certified Step-Free</h3>
+            <p>Publish-time golden-route contracts enforce zero wall-cuts, exact doorway binding, and <code>stepFree: false</code> on stairs and escalators.</p>
           </div>
-
-          <div class="arch-card">
-            <div class="arch-ic" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3>Privacy-First &amp; Zero-PII Architecture</h3>
-            <p>
-              Shoppers, patients, and students never create accounts or install tracking SDKs. Real-User Monitoring beacons enforce client and server-side Zero-PII scrubbing, with zero cross-site ad cookies and full UK GDPR alignment.
-            </p>
+          <div class="spec-card">
+            <div class="spec-tag">UK GDPR</div>
+            <h3>Zero-PII Telemetry</h3>
+            <p>No user accounts, no tracking cookies, and client + server Zero-PII scrubbing on operational health beacons.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section section-dark" id="open-core">
+    <section class="section" id="open-core">
       <div class="wrap">
-        <div class="sec-head">
-          <span class="sec-tag">Open Standards &amp; Continuity</span>
-          <h2>Open Core by Design — Zero Vendor Lock-In</h2>
-          <p>
-            Public infrastructure should never be trapped inside proprietary silos. INDOTEC publishes the IndoorStep Code v1.0 location standard, zero-dependency SDKs, and a self-hostable offline 3D continuity server publicly on GitHub.
-          </p>
+        <div class="sec-top">
+          <div>
+            <h2>Open Core — zero vendor lock-in</h2>
+            <p>Public location standard, zero-dependency SDKs, and self-hostable Docker continuity viewer (~40 MB RAM).</p>
+          </div>
+          <a class="sec-link" href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">github.com/indoorstep/indoorstep-open &nearr;</a>
         </div>
 
-        <div class="table-wrap">
-          <table class="open-table">
+        <div class="table-box">
+          <table class="compact-table">
             <thead>
               <tr>
                 <th>Component</th>
                 <th>License</th>
-                <th>Rights &amp; Continuity Guarantee</th>
+                <th>Scope</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>IndoorStep Code v1.0 Spec</strong> (<code>spec/</code>)</td>
-                <td><span class="lic-tag">CC0-1.0</span></td>
-                <td>Public-domain, patent-safe coordinate and floor addressing grammar with frozen SHA-256 registry vectors.</td>
+                <td><strong>IndoorStep Code v1.0</strong> (<code>spec/</code>)</td>
+                <td><span class="lic teal">CC0-1.0</span></td>
+                <td>Frozen coordinate &amp; floor grammar with SHA-256 test vectors.</td>
               </tr>
               <tr>
                 <td><strong>JS, Python &amp; Go SDKs</strong> (<code>packages/</code>)</td>
-                <td><span class="lic-tag">Apache-2.0</span></td>
-                <td>Zero-dependency libraries embeddable freely in commercial, academic, or public-sector software.</td>
+                <td><span class="lic teal">Apache-2.0</span></td>
+                <td>Zero-dependency libraries for commercial or public-sector software.</td>
               </tr>
               <tr>
-                <td><strong>Offline 3D Viewer &amp; Continuity Server</strong> (<code>viewer/</code>, <code>server/</code>)</td>
-                <td><span class="lic-tag purple">AGPL-3.0</span></td>
-                <td>Self-host any exported venue map via Docker (~40 MB RAM) in under 5 minutes with zero dependency on our cloud.</td>
+                <td><strong>Offline 3D Viewer &amp; Server</strong> (<code>viewer/</code>, <code>server/</code>)</td>
+                <td><span class="lic">AGPL-3.0</span></td>
+                <td>Self-host any venue map via Docker with zero dependency on our cloud.</td>
               </tr>
               <tr>
                 <td><strong>Venue Map Files</strong> (<code>.isdir.json</code>, <code>.imdf.zip</code>)</td>
-                <td><span class="lic-tag">Venue-Owned</span></td>
-                <td>Venues retain 100% ownership and 1-click export of their floorplans in open OGC / Apple IMDF 1.0 format.</td>
+                <td><span class="lic teal">Venue-Owned</span></td>
+                <td>100% venue ownership with 1-click OGC / Apple IMDF 1.0 export.</td>
               </tr>
             </tbody>
           </table>
         </div>
-
-        <div class="open-cta-row">
-          <span style="font-size:14px;color:#cbd5e1">Public repository: <strong style="color:#ffffff">github.com/indoorstep/indoorstep-open</strong></span>
-          <div style="display:flex;flex-wrap:wrap;gap:10px">
-            <a class="btn btn-primary btn-sm" href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">Browse Open-Core Repo &nearr;</a>
-            <a class="btn btn-ghost-dark btn-sm" href="https://indoorstep.org/docs" target="_blank" rel="noopener">Technical Architecture &rarr;</a>
-          </div>
-        </div>
       </div>
     </section>
 
-    <section class="section" id="company">
+    <section class="section section-white" id="company">
       <div class="wrap">
-        <div class="sec-head">
-          <span class="sec-tag">Corporate Identity &amp; Governance</span>
-          <h2>About INDOTEC LIMITED</h2>
-          <p>
-            Registered in England and Wales, INDOTEC LIMITED develops and operates commercial SaaS products and open-source geospatial tooling from the United Kingdom.
-          </p>
+        <div class="sec-top">
+          <div>
+            <h2>Company &amp; contact</h2>
+            <p>INDOTEC LIMITED is a UK software product company registered in England and Wales.</p>
+          </div>
         </div>
 
-        <div class="corp-grid" id="contact">
-          <div class="info-panel">
-            <h3>Registered Company Details</h3>
-            <dl class="kv-list">
-              <div class="kv-row">
-                <dt>Legal Name</dt>
-                <dd>INDOTEC LIMITED</dd>
-              </div>
-              <div class="kv-row">
-                <dt>Company Number</dt>
-                <dd>16181089 (England &amp; Wales)</dd>
-              </div>
-              <div class="kv-row">
-                <dt>Incorporated</dt>
-                <dd>13 January 2025</dd>
-              </div>
-              <div class="kv-row">
-                <dt>Registered Office</dt>
-                <dd>71&ndash;75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom</dd>
-              </div>
-              <div class="kv-row">
-                <dt>Trading Brand</dt>
-                <dd>IndoorStep&trade; (<a href="https://indoorstep.org" target="_blank" rel="noopener">indoorstep.org</a> &middot; UKIPO TM App. <code>UK00004490073</code>)</dd>
-              </div>
-              <div class="kv-row">
-                <dt>Primary Focus</dt>
-                <dd>Offline-First 3D Geospatial SaaS, Open IMDF Standards &amp; Applied AI Software Products</dd>
-              </div>
+        <div class="grid-2" id="contact">
+          <div class="panel">
+            <h3>Corporate registration</h3>
+            <dl class="kv">
+              <div class="kv-row"><dt>Legal name</dt><dd>INDOTEC LIMITED</dd></div>
+              <div class="kv-row"><dt>Company number</dt><dd>16181089 (England &amp; Wales)</dd></div>
+              <div class="kv-row"><dt>Incorporated</dt><dd>13 January 2025</dd></div>
+              <div class="kv-row"><dt>Registered office</dt><dd>71&ndash;75 Shelton Street, Covent Garden, London, WC2H 9JQ, UK</dd></div>
+              <div class="kv-row"><dt>Trading brand</dt><dd>IndoorStep&trade; (UKIPO App. <code>UK00004490073</code>)</dd></div>
             </dl>
           </div>
 
-          <div class="info-panel">
-            <h3>Direct Contact</h3>
-            <p style="margin:0;font-size:14.5px;color:var(--ink-muted)">
-              For venue pilots, enterprise licensing, technical partnerships, press, or governance inquiries, contact our team directly:
-            </p>
-            <div class="contact-cards">
-              <a class="contact-item" href="mailto:contact@indotec.co.uk">
-                <div>
-                  <strong>Corporate &amp; General Inquiries</strong>
-                  <span>INDOTEC LIMITED company, legal &amp; administrative contact</span>
-                </div>
-                <span class="contact-mail">contact@indotec.co.uk</span>
+          <div class="panel">
+            <h3>Direct contact</h3>
+            <div class="contact-list">
+              <a class="c-row" href="mailto:contact@indotec.co.uk">
+                <div><strong>Corporate &amp; legal</strong><span>INDOTEC LIMITED general inquiries</span></div>
+                <span class="c-mail">contact@indotec.co.uk</span>
               </a>
-
-              <a class="contact-item" href="mailto:contact@indoorstep.org">
-                <div>
-                  <strong>IndoorStep&trade; Product &amp; Venue Pilots</strong>
-                  <span>Malls, hospitals, universities, airports &amp; exhibitions</span>
-                </div>
-                <span class="contact-mail">contact@indoorstep.org</span>
+              <a class="c-row" href="mailto:contact@indoorstep.org">
+                <div><strong>IndoorStep&trade; product &amp; pilots</strong><span>Venues, malls, hospitals &amp; campuses</span></div>
+                <span class="c-mail">contact@indoorstep.org</span>
               </a>
-
-              <a class="contact-item" href="mailto:kesavan@indoorstep.org">
-                <div>
-                  <strong>Engineering &amp; Technical Partnerships</strong>
-                  <span>Open Core SDKs, IMDF tooling &amp; cloud architecture</span>
-                </div>
-                <span class="contact-mail">kesavan@indoorstep.org</span>
+              <a class="c-row" href="mailto:kesavan@indoorstep.org">
+                <div><strong>Engineering &amp; partnerships</strong><span>Open Core, IMDF &amp; cloud architecture</span></div>
+                <span class="c-mail">kesavan@indoorstep.org</span>
               </a>
             </div>
           </div>
@@ -402,21 +313,21 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <div class="foot-top">
-        <a class="brand" href="#top">
-          <img src="./assets/indotec-logo-256.png" alt="INDOTEC logo" width="32" height="32">
-          <span>INDOTEC <span class="brand-sub">LIMITED</span></span>
+      <div class="foot-row">
+        <a class="brand" href="#top" style="color:#fff">
+          <img src="./assets/indotec-logo-256.png" alt="INDOTEC" width="24" height="24">
+          <span class="brand-name">INDOTEC LIMITED</span>
         </a>
         <div class="foot-links">
-          <a href="https://indoorstep.org" target="_blank" rel="noopener">IndoorStep.org</a>
+          <a href="https://indoorstep.org" target="_blank" rel="noopener">IndoorStep</a>
           <a href="https://indoorstep.org/venues" target="_blank" rel="noopener">Live Venues</a>
           <a href="https://indoorstep.org/tools/imdf-validator" target="_blank" rel="noopener">IMDF Validator</a>
-          <a href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">GitHub Open Core</a>
-          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://github.com/indoorstep/indoorstep-open" target="_blank" rel="noopener">GitHub</a>
+          <a href="./privacy.html">Privacy</a>
         </div>
       </div>
       <div class="foot-legal">
-        &copy; 2025&ndash;2026 INDOTEC LIMITED. All rights reserved. Registered in England and Wales (Company No. 16181089). Registered Office: 71&ndash;75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom. IndoorStep&trade; is a trading name of INDOTEC LIMITED. IndoorStep wayfinding maps are provided for everyday pedestrian navigation and are not certified as life-safety or emergency evacuation systems.
+        &copy; 2025&ndash;2026 INDOTEC LIMITED &middot; Registered in England and Wales (Company No. 16181089) &middot; 71&ndash;75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom &middot; IndoorStep&trade; is a trading name of INDOTEC LIMITED. Maps are provided for everyday pedestrian wayfinding and are not certified as emergency life-safety systems.
       </div>
     </div>
   </footer>
@@ -425,15 +336,28 @@
     (function () {
       var btn = document.getElementById("menu-toggle");
       var drawer = document.getElementById("mobile-drawer");
-      if (!btn || !drawer) return;
-      btn.addEventListener("click", function () {
-        var open = drawer.classList.toggle("open");
-        btn.setAttribute("aria-expanded", open ? "true" : "false");
-      });
-      drawer.querySelectorAll("a").forEach(function (a) {
-        a.addEventListener("click", function () {
-          drawer.classList.remove("open");
-          btn.setAttribute("aria-expanded", "false");
+      if (btn && drawer) {
+        btn.addEventListener("click", function () {
+          var open = drawer.classList.toggle("open");
+          btn.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        drawer.querySelectorAll("a").forEach(function (a) {
+          a.addEventListener("click", function () {
+            drawer.classList.remove("open");
+            btn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+      var shot = document.getElementById("hero-shot");
+      var cap = document.getElementById("hero-cap");
+      var tabs = document.querySelectorAll(".tab-btn");
+      tabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          tabs.forEach(function (x) { x.classList.remove("active"); x.setAttribute("aria-selected", "false"); });
+          t.classList.add("active");
+          t.setAttribute("aria-selected", "true");
+          if (shot && t.dataset.src) shot.src = t.dataset.src;
+          if (cap && t.dataset.cap) cap.textContent = t.dataset.cap;
         });
       });
     })();
