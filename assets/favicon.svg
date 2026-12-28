@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0F1629"/>
+  <defs>
+    <clipPath id="dot">
+      <circle cx="32" cy="17.5" r="6.2"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#dot)">
+    <polygon points="24,10 40,10 24,26" fill="#8A4FFF"/>
+    <polygon points="40,10 40,26 24,26" fill="#10B99A"/>
+  </g>
+  <path d="M27.2 27.5 H36.8 V42.5 C36.8 46.8 34.4 51.2 32 54.5 C29.6 51.2 27.2 46.8 27.2 42.5 Z" fill="#FFFFFF"/>
+</svg>
