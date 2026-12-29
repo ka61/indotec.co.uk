@@ -112,9 +112,9 @@ code {
 }
 
 .brand-name {
-  font-size: 15.5px;
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
 }
 
 .brand-sep {
@@ -290,10 +290,10 @@ code {
 
 .hero h1 {
   margin: 0 0 14px;
-  font-size: clamp(32px, 3.8vw, 46px);
-  line-height: 1.05;
-  letter-spacing: -0.032em;
-  font-weight: 700;
+  font-size: clamp(30px, 3.4vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.024em;
+  font-weight: 500;
   color: #ffffff;
 }
 
@@ -416,10 +416,10 @@ code {
 
 .sec-top h2 {
   margin: 0;
-  font-size: clamp(22px, 2.5vw, 29px);
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  font-weight: 650;
+  font-size: clamp(20px, 2.2vw, 26px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 500;
 }
 
 .sec-top p {
@@ -475,10 +475,10 @@ code {
 
 .card h3 {
   margin: 0 0 6px;
-  font-size: 16.5px;
-  line-height: 1.2;
-  letter-spacing: -0.015em;
-  font-weight: 650;
+  font-size: 15.5px;
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+  font-weight: 500;
 }
 
 .card p {
@@ -574,10 +574,10 @@ code {
 
 .spec-card h3 {
   margin: 0 0 5px;
-  font-size: 15px;
-  line-height: 1.2;
-  letter-spacing: -0.012em;
-  font-weight: 650;
+  font-size: 14.5px;
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  font-weight: 500;
 }
 
 .spec-card p {
@@ -637,100 +637,89 @@ code {
   color: var(--teal);
 }
 
-/* Corporate + Contact 2-column */
-.grid-2 {
+/* Subtle Corporate & Contact band */
+.section-subtle {
+  padding: 28px 0;
+  background: var(--paper-soft);
+  border-top: 1px solid var(--line);
+}
+
+.subtle-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: start;
 }
 
-.panel {
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 18px 20px;
-  box-shadow: var(--shadow);
+.subtle-heading {
+  margin: 0 0 9px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b7388;
 }
 
-.panel h3 {
-  margin: 0 0 12px;
-  font-size: 16.5px;
-  letter-spacing: -0.015em;
-  font-weight: 650;
-}
-
-.kv {
+.subtle-kv {
   margin: 0;
   display: grid;
-  gap: 8px;
+  gap: 5px;
 }
 
-.kv-row {
+.subtle-kv-row {
   display: grid;
-  grid-template-columns: 136px 1fr;
+  grid-template-columns: 116px 1fr;
   gap: 10px;
-  font-size: 13.3px;
-  padding-bottom: 7px;
-  border-bottom: 1px solid #f0f0e8;
+  font-size: 12.5px;
+  line-height: 1.45;
 }
 
-.kv-row:last-child {
+.subtle-kv-row dt {
+  color: #6b7388;
+  font-weight: 400;
+}
+
+.subtle-kv-row dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.subtle-contacts {
+  display: grid;
+  gap: 7px;
+}
+
+.subtle-c {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #ecece4;
+  font-size: 12.6px;
+  text-decoration: none;
+}
+
+.subtle-c:last-child {
   border-bottom: 0;
   padding-bottom: 0;
 }
 
-.kv-row dt {
+.subtle-c-lbl {
   color: var(--muted);
+}
+
+.subtle-c-mail {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  color: var(--ink);
   font-weight: 500;
 }
 
-.kv-row dd {
-  margin: 0;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.contact-list {
-  display: grid;
-  gap: 8px;
-}
-
-.c-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 10px 12px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--line);
-  background: var(--paper-soft);
-  text-decoration: none;
-  transition: border-color 0.14s ease, background 0.14s ease;
-}
-
-.c-row:hover {
-  border-color: var(--accent);
-  background: var(--white);
-}
-
-.c-row strong {
-  display: block;
-  font-size: 13.3px;
-  color: var(--ink);
-}
-
-.c-row span {
-  display: block;
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.c-mail {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 12.2px;
-  font-weight: 600;
+.subtle-c:hover .subtle-c-mail {
   color: var(--accent);
-  flex-shrink: 0;
+  text-decoration: underline;
 }
 
 /* Footer — compact navy */
@@ -784,8 +773,9 @@ code {
 
 .sub-hero h1 {
   margin: 0 0 6px;
-  font-size: clamp(24px, 3vw, 32px);
-  letter-spacing: -0.025em;
+  font-size: clamp(22px, 2.8vw, 29px);
+  letter-spacing: -0.02em;
+  font-weight: 500;
 }
 
 .sub-hero p {
@@ -801,8 +791,9 @@ code {
 
 .prose h2 {
   margin: 22px 0 6px;
-  font-size: 17px;
-  letter-spacing: -0.015em;
+  font-size: 16px;
+  letter-spacing: -0.012em;
+  font-weight: 500;
 }
 
 .prose p,
@@ -817,8 +808,9 @@ code {
 
 @media (max-width: 920px) {
   .hero-grid,
-  .grid-2 {
+  .subtle-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
   .grid-3 {
     grid-template-columns: 1fr;
@@ -846,12 +838,12 @@ code {
   .grid-4 {
     grid-template-columns: 1fr;
   }
-  .kv-row {
+  .subtle-kv-row {
     grid-template-columns: 1fr;
-    gap: 2px;
+    gap: 1px;
   }
-  .c-row {
+  .subtle-c {
     flex-direction: column;
-    align-items: flex-start;
+    gap: 2px;
   }
 }
